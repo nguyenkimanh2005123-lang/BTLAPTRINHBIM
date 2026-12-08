@@ -141,6 +141,7 @@ public class Class1 : IExternalCommand
 
                 transWrite.Commit();
             }
+         
 
             MessageBox.Show(
 $"Đã tạo trường dữ liệu Text và ghi tọa độ thành công cho {count} đối tượng Tường!",
